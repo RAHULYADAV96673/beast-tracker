@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #0A0A0F;
+  color: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+code {
+  font-family: 'JetBrains Mono', monospace;
+}
